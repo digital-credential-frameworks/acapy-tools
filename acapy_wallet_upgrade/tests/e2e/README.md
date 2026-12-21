@@ -13,7 +13,7 @@ poetry run pytest -m e2e -k pg
 ```
 
 ## Architecture
-The Containers class in containers.py is used to create and manage [aries-cloudagent-python](https://github.com/hyperledger/aries-cloudagent-python) docker containers. The class provides methods to create docker agents and encapsulates the logic for doing so.
+The Containers class in containers.py is used to create and manage [aries-cloudagent-python](https://github.com/digital-credential-frameworks/acapy) docker containers. The class provides methods to create docker agents and encapsulates the logic for doing so.
 
 The E2E module uses the Containers class to implement the WalletTypeToBeTested class, which contains fixtures that start and stop/takedown the agent containers. The WalletTypeToBeTested class is extended by each test scenario, which consumes the fixtures.
 

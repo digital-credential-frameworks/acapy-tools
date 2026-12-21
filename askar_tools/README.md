@@ -1,4 +1,4 @@
-# Tools: This repo contains a collection of tools for interacting with an Aries Cloud Agent Python (ACAPy) askar wallets.
+# Tools: This repo contains a collection of tools for interacting with ACA-Py Askar wallets.
 
 ## Prerequisites:
 

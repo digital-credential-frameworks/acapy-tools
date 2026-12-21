@@ -1,7 +1,7 @@
 [tool.poetry]
 name = "askar-tools"
 version = "0.1.0"
-description = "Tools for managing Aries Askar wallets"
+description = "Tools for managing Askar wallets"
 authors = [
 	"Andrew Whitehead <cywolf@gmail.com>",
 	"Adam Burdett <burdettadam@gmail.com>",
@@ -16,7 +16,7 @@ classifiers = [
 	"Operating System :: OS Independent",
 ]
 readme = "README.md"
-repository = "https://github.com/hyperledger/aries-acapy-tools.git"
+repository = "https://github.com/digital-credential-frameworks/acapy-tools.git"
 
 [tool.poetry.dependencies]
 python = "^3.10"
