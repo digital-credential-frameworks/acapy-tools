@@ -3,9 +3,9 @@
 #
 
 repository:
-  name: aries-acapy-tools
-  description: Hyperledger Aries
-  homepage: https://wiki.hyperledger.org/display/aries
+  name: acapy-tools
+  description: Tools for ACA-Py wallets
+  homepage: https://aca-py.org
   default_branch: main
   has_downloads: true
   has_issues: true
